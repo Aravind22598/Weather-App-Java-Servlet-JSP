@@ -46,6 +46,4 @@ Java Web Application (JSP + Servlets)
 
 ![WeatherApp Screenshot](screenshots/3s.jpeg)
 
-## Created by:
-- [Darshan Bajgain](https://github.com/darshanbajgain) 
 
